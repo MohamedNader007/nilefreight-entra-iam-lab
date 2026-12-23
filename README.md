@@ -38,16 +38,3 @@ The AD lab is the on-prem side, this repo is the cloud side, and Cloud Sync conn
 | 17 | Lifecycle Workflows and Graph PowerShell JML | Governance | ⏳ |
 | 18 | Logs, KQL and Secure Score | Governance | ⏳ |
 | 19 | Final README and exam review | — | ⏳ |
-
-## Layout
-
-Folders get added as the tasks need them.
-
-| Folder | What's in it | Added in |
-|--------|--------------|----------|
-| `docs/` | One write-up per task | Every task |
-| `docs/images/` | Screenshots for the docs | Every task |
-| `policies/` | Conditional Access policies exported as JSON | Task 7 |
-| `runbooks/` | Break-glass and lockout recovery steps | Task 7 |
-| `scripts/` | Graph PowerShell: JML from `hr_feed.csv` and reports | Tasks 4, 17, 18 |
-| `reports/` | Access review and sign-in report results | Tasks 15, 18 |
