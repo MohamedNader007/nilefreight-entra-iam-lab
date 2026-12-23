@@ -19,22 +19,26 @@ The AD lab is the on-prem side, this repo is the cloud side, and Cloud Sync conn
 | # | Task | SC-300 area | Status |
 |---|------|-------------|--------|
 | 0 | [Tenant setup and break-glass accounts](docs/00-tenant-setup.md) | Setup | ✅ Done |
-| 1 | Users, admin roles and Admin Units | Users and identities | ⏳ |
-| 2 | Licensing and dynamic groups | Users and identities | ⏳ |
-| 3 | Guests and external collaboration | Users and identities | ⏳ |
-| 4 | Cloud Sync from the AD lab | Users and identities | ⏳ |
-| 5 | MFA and authentication methods | Authentication and access | ⏳ |
-| 6 | SSPR, smart lockout and password protection | Authentication and access | ⏳ |
-| 7 | Conditional Access baseline | Authentication and access | ⏳ |
-| 8 | Risk-based policies | Authentication and access | ⏳ |
-| 9 | Global Secure Access | Authentication and access | ⏳ |
-| 10 | App registration and consent | Workload identities | ⏳ |
-| 11 | SAML SSO for an app | Workload identities | ⏳ |
-| 12 | Managed identities and Key Vault | Workload identities | ⏳ |
-| 13 | Defender for Cloud Apps | Workload identities | ⏳ |
-| 14 | Access packages and terms of use | Governance | ⏳ |
-| 15 | Access reviews | Governance | ⏳ |
-| 16 | PIM for Entra roles and Azure resources | Governance | ⏳ |
-| 17 | Lifecycle Workflows and Graph PowerShell JML | Governance | ⏳ |
-| 18 | Logs, KQL and Secure Score | Governance | ⏳ |
-| 19 | Final README and exam review | — | ⏳ |
+| 1 | Built-in and custom roles, Administrative Units | Users and identities | ⏳ |
+| 2 | Tenant settings and company branding | Users and identities | ⏳ |
+| 3 | Users, groups, custom security attributes and licenses | Users and identities | ⏳ |
+| 4 | Device join and registration | Users and identities | ⏳ |
+| 5 | Guests, external identity providers and cross-tenant access | Users and identities | ⏳ |
+| 6 | Entra Connect Sync from the AD lab (PHS, PTA, seamless SSO) | Users and identities | ⏳ |
+| 7 | Entra Cloud Sync and the on-prem to cloud leaver test | Users and identities | ⏳ |
+| 8 | Authentication methods (Authenticator, TAP, passkeys, WHfB) | Authentication and access | ⏳ |
+| 9 | SSPR, password protection and smart lockout | Authentication and access | ⏳ |
+| 10 | Conditional Access baseline | Authentication and access | ⏳ |
+| 11 | Advanced Conditional Access (session, CAE, auth context, protected actions) | Authentication and access | ⏳ |
+| 12 | ID Protection: user, sign-in and workload identity risk | Authentication and access | ⏳ |
+| 13 | Global Secure Access and Private Access to FS01 | Authentication and access | ⏳ |
+| 14 | Managed identities, service principals and gMSA | Workload identities | ⏳ |
+| 15 | App registrations, API permissions, app roles and consent | Workload identities | ⏳ |
+| 16 | Enterprise apps: SAML SSO, app collections and App Proxy | Workload identities | ⏳ |
+| 17 | Defender for Cloud Apps | Workload identities | ⏳ |
+| 18 | Entitlement management and access packages | Governance | ⏳ |
+| 19 | Access reviews | Governance | ⏳ |
+| 20 | PIM for Entra roles, Azure resources and groups | Governance | ⏳ |
+| 21 | Lifecycle Workflows and Graph PowerShell JML | Governance | ⏳ |
+| 22 | Logs, KQL, workbooks and Secure Score | Governance | ⏳ |
+| 23 | Final README and exam review | — | ⏳ |
