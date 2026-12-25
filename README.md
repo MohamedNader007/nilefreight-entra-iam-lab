@@ -19,7 +19,7 @@ The AD lab is the on-prem side, this repo is the cloud side, and Cloud Sync conn
 | # | Task | SC-300 area | Status |
 |---|------|-------------|--------|
 | 0 | [Tenant setup and break-glass accounts](docs/00-tenant-setup.md) | Setup | ✅ Done |
-| 1 | Built-in and custom roles, Administrative Units | Users and identities | ⏳ |
+| 1 | [Built-in and custom roles, Administrative Units](docs/01-roles-admin-units.md) | Users and identities | ✅ Done |
 | 2 | Tenant settings and company branding | Users and identities | ⏳ |
 | 3 | Users, groups, custom security attributes and licenses | Users and identities | ⏳ |
 | 4 | Device join and registration | Users and identities | ⏳ |
