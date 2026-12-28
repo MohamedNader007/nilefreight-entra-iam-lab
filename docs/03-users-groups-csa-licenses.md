@@ -34,7 +34,11 @@ The team is cloud-only on purpose: the AD users will be synced in Task 6, so cre
 | helpdesk.cairo opens Karim's custom security attributes | ❌ "You don't have access" |
 | Ali after restore | ✅ License and groups back, audit log shows Delete user + Restore user |
 
+![Bulk create results](images/t3-bulk-results.png)
+![Dynamic group rule](images/t3-dynamic-group-rule.png)
+![Dynamic group members](images/t3-dynamic-group-members.png)
 ![Naming policy](images/t3-naming-policy.png)
+![Admin-created group gets no prefix](images/t3-naming-admin.png)
 ![Expiration policy](images/t3-expiration.png)
 ![Direct license blocked](images/t3-license-direct-blocked.png)
 ![Group license](images/t3-license-group.png)
